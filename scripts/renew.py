@@ -514,7 +514,7 @@ def main():
     own = os.path.join(OUT, 'own')
     for file in sorted(os.listdir(own)):
         data = open(os.path.join(own, file), 'rb').read()
-        files.append(('byteprinthq/library', '', 'catalog/own/' + file, data, json.loads(data)))
+        files.append(('bloxent/library', '', 'catalog/own/' + file, data, json.loads(data)))
 
     entries, names, slugs, startups = [], set(), set(), set()
     for source, commit, path, data, egg in files:
